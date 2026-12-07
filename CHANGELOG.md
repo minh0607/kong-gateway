@@ -4,6 +4,52 @@ All notable changes to the SEHC AI Gateway are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); this project uses
 semantic-ish versioning.
 
+## [Unreleased]
+
+## [1.7.17] — 2026-12-07
+
+### Added
+- **Usage Report (portal "Report" tab).** A management-facing **cost-avoidance**
+  report: how much the company would have paid a commercial AI API for the same
+  token volume it ran on-prem, over a **custom date range** (or presets: today /
+  7d / 30d / this month / last month). Built for an IT Director / CFO audience.
+  - **"Estimated cost avoided" headline (USD)** — on-prem prompt/completion tokens
+    priced against a commercial provider, with a plain-language explanation of
+    what the figure means and a transparent cost-basis line (prints to PDF).
+  - **Editable provider list**, persisted in the browser: choose which commercial
+    model to price against, edit `$`/1M input & output, and add / rename / delete
+    providers. Ships with **budget-tier defaults** (GPT-4o mini / Gemini Flash /
+    Claude Haiku) that match the quality class of the self-hosted open models, so
+    the comparison is like-for-like.
+  - **Dashboard:** KPI tiles (tokens, requests, projects, IPs, models, 5xx); a
+    **provider comparison table** (what each commercial API would have cost for
+    the same tokens, vs `$0` API fees on-prem); a **cost-avoided-per-day** trend
+    chart, a **cumulative savings** chart, and a **cost-avoided-by-project donut**;
+    horizontal-bar breakdowns (Top Projects / Models by cost avoided, Top Source
+    IPs by requests); and a grouped detail table with a **Saved ($)** column.
+  - **Group by** chips (Project / IP / Model) pivot the table on demand — toggle
+    and reorder to nest however you need; a totals row anchors the bottom.
+  - **Project display names** — map each internal consumer key to a friendly,
+    stakeholder-facing label (🏷 Project labels, persisted in the browser); the
+    report, charts, detail table, CSV and HTML export all show the label while the
+    admin still manages the mapping by internal key.
+  - **Exports:** a **standalone HTML report** (self-contained, styling inlined —
+    emailable to stakeholders without portal access), **CSV**, and **Print / PDF**.
+  - Backed by a new admin-gated endpoint `GET /report/api?from=&to=` in
+    `kong-usermgmt` that aggregates the Kong request log to
+    `consumer × IP × model × day`. Scans are bounded (line cap + wall-clock
+    deadline + single-flight lock) so a wide query can't starve the auth worker;
+    very large result sets collapse the day dimension (totals stay exact) and the
+    UI warns.
+
+### Changed
+- **Request-log retention.** `deploy/logrotate-kong-requests` now rotates
+  **daily and keeps 90 dated files** (`requests.log-YYYYMMDD[.gz]`) instead of a
+  single ~10 MB rolling file, so the Usage Report can reach back across the
+  retention window. The Requests and Usage tabs now fetch only the **tail**
+  (`Range: bytes=-8MB`) of the live log, so they stay fast regardless of a day's
+  volume.
+
 ## [1.7.16] — 2026-11-28
 
 ### Security

@@ -21,6 +21,9 @@ def create_app() -> Flask:
     audit.configure(cfg)
     audit.start_housekeeping_thread()
 
+    import report
+    report.configure(cfg)
+
     import mailer
     mailer.configure(cfg)
 
@@ -41,11 +44,13 @@ def create_app() -> Flask:
     from users import bp as users_bp
     from audit import bp as audit_bp
     from smtp_api import bp as smtp_bp
+    from report import bp as report_bp
 
     app.register_blueprint(auth_bp)
     app.register_blueprint(users_bp)
     app.register_blueprint(audit_bp)
     app.register_blueprint(smtp_bp)
+    app.register_blueprint(report_bp)
 
     return app
 

@@ -106,6 +106,73 @@
   .statc:nth-child(6n+4){--sc:#b45309} .statc:nth-child(6n+5){--sc:#0ea5e9} .statc:nth-child(6n+6){--sc:#e11d48}
   .statc .n{font-size:26px;font-weight:800;color:var(--text)}
   .statc .l{font-size:11px;color:var(--sub);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+  /* ---------- Usage Report ---------- */
+  .rep-chips{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .rep-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid var(--line);border-radius:20px;background:var(--card);color:var(--sub);font-size:12px;font-weight:700;cursor:pointer;user-select:none;transition:all .15s}
+  .rep-chip:hover{border-color:var(--primary);color:var(--text)}
+  .rep-chip.on{background:var(--primary-l);color:var(--primary-t);border-color:var(--primary)}
+  .rep-chip .ord{font-size:10px;width:16px;height:16px;line-height:16px;text-align:center;border-radius:50%;background:var(--primary);color:#fff;font-weight:800}
+  .rep-chart{width:100%;height:150px;display:block}
+  .rep-chart .axis{stroke:var(--line);stroke-width:1}
+  .rep-chart .area{fill:var(--primary);opacity:.13}
+  .rep-chart .line{fill:none;stroke:var(--primary);stroke-width:2}
+  .rep-chart rect:hover{fill:var(--primary);opacity:.09}
+  .rep-grp td{font-variant-numeric:tabular-nums}
+  .rep-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:4px 0 18px}
+  @media(max-width:980px){.rep-grid3{grid-template-columns:1fr}}
+  .rep-grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:980px){.rep-grid2{grid-template-columns:1fr}}
+  .rep-donut{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .rep-donut svg{width:150px;height:150px;flex:none}
+  .rep-dleg{display:flex;flex-direction:column;gap:7px;font-size:12.5px;min-width:220px;flex:1}
+  .rep-dleg-row{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:8px}
+  .rep-dleg-sw{width:12px;height:12px;border-radius:3px}
+  .rep-dleg-val{font-variant-numeric:tabular-nums;color:var(--sub);font-weight:700;white-space:nowrap}
+  .rep-bcard{padding:14px 16px;box-shadow:none}
+  .rep-btitle{font-weight:700;font-size:13px;margin-bottom:11px;display:flex;align-items:baseline;gap:6px}
+  .rep-bars{display:flex;flex-direction:column;gap:9px}
+  .rep-bar-row{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:9px;font-size:12px}
+  .rep-bar-lab{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text);font-weight:600}
+  .rep-bar-track{height:14px;background:var(--hover);border-radius:7px;overflow:hidden}
+  .rep-bar-fill{height:100%;background:var(--primary);border-radius:7px;min-width:3px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .rep-bar-val{font-variant-numeric:tabular-nums;color:var(--sub);font-weight:700;white-space:nowrap}
+  .rep-hero{background:linear-gradient(135deg,var(--primary),#1e40af);color:#fff;border-radius:14px;padding:20px 24px;margin:16px 0 2px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .rep-hero .lab{font-size:12px;text-transform:uppercase;letter-spacing:.6px;opacity:.88;font-weight:700}
+  .rep-hero .big{font-size:40px;font-weight:800;line-height:1.05;margin-top:5px;font-variant-numeric:tabular-nums}
+  .rep-hero .sub{font-size:16px;opacity:.92;margin-top:3px;font-variant-numeric:tabular-nums}
+  .rep-hero .basis{font-size:11.5px;opacity:.85;max-width:340px;text-align:right;line-height:1.45}
+  @media(max-width:720px){.rep-hero{align-items:flex-start}.rep-hero .basis{text-align:left}}
+  .rep-assume{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:10px 0 2px;font-size:12px;color:var(--sub)}
+  .rep-assume label{display:inline-flex;align-items:center;gap:5px;font-weight:600}
+  .rep-assume input{width:auto;padding:4px 7px;font-size:12px}
+  .rep-assume select{width:auto;padding:4px 7px;font-size:12px;font-weight:700;color:var(--primary-t)}
+  .rep-cmp{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:4px}
+  .rep-cmp th{text-align:left;font-weight:700;color:var(--sub);padding:5px 8px;border-bottom:1px solid var(--line);font-size:11.5px}
+  .rep-cmp td{padding:6px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+  .rep-cmp tfoot td{padding-top:9px;border-bottom:none;border-top:2px solid var(--line)}
+  .rep-cmp-on{background:var(--primary-l)}
+  .rep-cmp-tag{font-size:10px;font-weight:700;color:var(--primary-t);background:var(--primary-l);padding:1px 6px;border-radius:6px;margin-left:6px;text-transform:uppercase;letter-spacing:.4px}
+  .rep-explain{font-size:12.5px;color:var(--sub);line-height:1.5;margin:8px 2px 2px;max-width:720px}
+  .rep-labels{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+  .rep-labels[hidden]{display:none}
+  .rep-labels h4{margin:0 0 6px;font-size:13px}
+  .rep-lrow{display:grid;grid-template-columns:minmax(120px,1fr) 16px minmax(160px,1.4fr);gap:9px;align-items:center;margin-top:7px;font-size:12.5px}
+  .rep-lrow code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rep-lrow input{padding:4px 8px;font-size:12.5px}
+  .rep-warn{background:#fef3c7;color:#92400e;border:1px solid #fde68a;border-radius:10px;padding:9px 12px;font-size:12.5px;margin:12px 0}
+  html.dark .rep-warn{background:#422006;color:#fde68a;border-color:#713f12}
+  .print-head{display:none}
+  @media print{
+    aside,.topbar,.rep-controls,#rep_assume,#rep_labels,#toast{display:none !important}
+    main{margin:0 !important} .content{padding:0 !important;max-width:none}
+    section[id^="tab-"]:not(#tab-report){display:none !important}
+    .card{box-shadow:none;border:none;padding:0}
+    .print-head{display:block;margin-bottom:14px}
+    .print-head h1{font-size:18px;margin:0 0 2px} .print-head .pmeta{font-size:12px;color:#444}
+    .statc{break-inside:avoid;box-shadow:none;border:1px solid #ccc}
+    table{font-size:11px} tr{break-inside:avoid}
+    @page{margin:14mm}
+  }
   table.matrix th,table.matrix td{text-align:center;white-space:nowrap}
   table.matrix th:first-child,table.matrix td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
   table.matrix .yes{color:#16a34a;font-weight:800;font-size:15px} table.matrix .no{color:var(--line)}
@@ -173,6 +240,7 @@
     <div class="nav-item" data-tab="upstreams"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7M12 17.25h.008v.008H12v-.008z"/></svg></span><span>Upstreams</span></div>
     <div class="nav-item" data-tab="usage"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg></span><span>Usage</span></div>
     <div class="nav-item" data-tab="requests"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z"/></svg></span><span>Requests</span></div>
+    <div class="nav-item" data-tab="report"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7.5 15.75l3-3.75 3 2.25 4.5-6"/></svg></span><span>Report</span></div>
     <div class="nav-item" data-tab="test"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg></span><span>Test</span></div>
     <div class="nav-item" data-tab="audit"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg></span><span>Audit</span></div>
     <div class="nav-item" data-tab="plugins"><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 01-.657.643 48.39 48.39 0 01-4.163-.3c.186 1.613.293 3.25.315 4.907a.656.656 0 01-.658.663v0c-.355 0-.676-.186-.959-.401a1.647 1.647 0 00-1.003-.349c-1.036 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401v0c.31 0 .555.26.532.57a48.039 48.039 0 01-.642 5.056c1.518.19 3.058.309 4.616.354a.64.64 0 00.657-.643v0c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.035 1.008-1.875 2.25-1.875 1.243 0 2.25.84 2.25 1.875 0 .369-.128.713-.349 1.003-.215.283-.4.604-.4.959v0c0 .333.277.599.61.58a48.1 48.1 0 005.427-.63 48.05 48.05 0 00.582-4.717.532.532 0 00-.533-.57v0c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.035 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.37 0 .713.128 1.003.349.283.215.604.401.96.401v0a.656.656 0 00.658-.663 48.422 48.422 0 00-.37-5.36c-1.676.14-3.366.204-5.062.192v0a.657.657 0 01-.643-.658z"/></svg></span><span>Plugins</span></div>
@@ -494,6 +562,74 @@
       </div>
     </section>
 
+    <!-- ===== USAGE REPORT ===== -->
+    <section id="tab-report" class="hidden">
+      <div class="card">
+        <div class="print-head">
+          <h1>SEHC AI Gateway — Usage Report</h1>
+          <div class="pmeta" id="rep_printmeta"></div>
+        </div>
+        <div class="row" style="justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px">
+          <div>
+            <h2 style="margin:0">Usage Report</h2>
+            <p class="hint" id="rep_hint" style="margin:4px 0 0">How much the on-prem LLM gateway saved vs a commercial API — by project, model and source IP, for any date range. Tune the cost basis, then export to CSV or print to PDF.</p>
+          </div>
+          <div class="rep-controls" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end">
+            <span style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px">
+              <input type="date" id="rep_from" onchange="loadReport()" style="width:auto;padding:5px 8px"/>
+              <span class="muted">→</span>
+              <input type="date" id="rep_to" onchange="loadReport()" style="width:auto;padding:5px 8px"/>
+            </span>
+            <select id="rep_preset" onchange="repPreset(this.value)" style="width:auto;padding:6px 8px" title="Quick range">
+              <option value="">Range…</option>
+              <option value="today">Today</option>
+              <option value="7d">Last 7 days</option>
+              <option value="30d" selected>Last 30 days</option>
+              <option value="month">This month</option>
+              <option value="lastmonth">Last month</option>
+            </select>
+            <button class="btn sec sm" onclick="repToggleLabels()">🏷 Project labels</button>
+            <button class="btn sec sm" onclick="repExportHtml()">⬇ HTML report</button>
+            <button class="btn sec sm" onclick="repCSV()">⬇ CSV</button>
+            <button class="btn sec sm" onclick="repPrint()">🖨 Print / PDF</button>
+            <button class="btn sec sm" onclick="loadReport()">↻ Refresh</button>
+          </div>
+        </div>
+        <div class="row rep-controls" style="margin-top:14px;align-items:center;gap:14px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <span class="muted" style="font-weight:700">Group by:</span>
+            <span class="rep-chips" id="rep_chips"></span>
+          </div>
+          <div class="rep-chips" style="margin-left:auto">
+            <select id="rep_fcon" onchange="renderReport()" title="Filter project" style="width:auto;padding:5px 8px"><option value="">All projects</option></select>
+            <select id="rep_fip" onchange="renderReport()" title="Filter source IP" style="width:auto;padding:5px 8px"><option value="">All IPs</option></select>
+            <select id="rep_fmodel" onchange="renderReport()" title="Filter model" style="width:auto;padding:5px 8px"><option value="">All models</option></select>
+          </div>
+        </div>
+        <div id="rep_warn"></div>
+        <div id="rep_hero"></div>
+        <div id="rep_explain" class="rep-explain"></div>
+        <div id="rep_labels" class="rep-labels" hidden></div>
+        <div id="rep_assume" class="rep-assume">
+          <span class="muted" style="font-weight:700">Compare vs:</span>
+          <select id="rep_prov" onchange="repProvSelect()" title="Provider to price against"></select>
+          <label>Input $/1M <input type="number" id="rep_pin" value="0.15" step="any" min="0" oninput="repProvEdit()"></label>
+          <label>Output $/1M <input type="number" id="rep_pout" value="0.60" step="any" min="0" oninput="repProvEdit()"></label>
+          <button type="button" class="btn sec sm" onclick="repProvAdd()" title="Add a provider">+ Add</button>
+          <button type="button" class="btn sec sm" onclick="repProvRename()" title="Rename this provider">Rename</button>
+          <button type="button" class="btn sec sm" onclick="repProvDelete()" title="Delete this provider">Delete</button>
+        </div>
+        <div id="rep_compare" style="margin:6px 0 2px"></div>
+        <div id="rep_stats" class="stats" style="margin-top:16px"></div>
+        <div id="rep_trendrow" class="rep-grid2" style="margin:4px 0 14px"><div id="rep_chartwrap"></div><div id="rep_cumwrap"></div></div>
+        <div id="rep_donutwrap" style="margin:0 0 14px"></div>
+        <div id="rep_breakdown" class="rep-grid3"></div>
+        <div style="overflow:auto">
+          <table><thead id="rep_head"></thead><tbody id="rep_body"><tr><td class="muted">Loading…</td></tr></tbody></table>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== REQUESTS ===== -->
     <section id="tab-requests" class="hidden">
       <div class="card">
@@ -642,6 +778,10 @@ const API=(function(){const p=location.pathname;const base=(p.indexOf('/aigw/')=
   return use.replace(/\/$/,'');})();
 const METRICS=(function(){const p=location.pathname;return (p.indexOf('/aigw/')===0||p==='/aigw')?'/aigw/metrics':'/metrics';})();
 const REQLOG=(function(){const p=location.pathname;return (p.indexOf('/aigw/')===0||p==='/aigw')?'/aigw/requests':'/requests';})();
+// requests.log rotates daily (90-day history for the Report tab), so it is NOT size-capped.
+// The Requests/Usage tabs only need recent traffic, so they fetch the tail — nginx sends
+// Accept-Ranges and both parsers already skip a truncated first line. Keeps parse bounded.
+const REQTAILBYTES=8388608;
 const MTEST=(function(){const p=location.pathname;return (p.indexOf('/aigw/')===0||p==='/aigw')?'/aigw/modeltest':'/modeltest';})();
 const AUDIT=(function(){const p=location.pathname;return (p.indexOf('/aigw/')===0||p==='/aigw')?'/aigw/auditlog':'/auditlog';})();
 const $=s=>document.querySelector(s);
@@ -672,7 +812,7 @@ async function api(method,path,body){
 const slugOk=s=>/^[a-z0-9]([a-z0-9-]*[a-z0-9])?$/.test(s);
 function tagList(t){return(t||[]).map(x=>{let c='pill';if(x.startsWith('box:'))c='pill box';else if(x.startsWith('model:'))c='pill model';return `<span class="${c}">${esc(x)}</span>`;}).join('');}
 
-const PAGES={overview:['Overview','How models, routes, ACL groups and projects are linked'],topology:['Topology','The whole map — each service with its routes, plugins, ACL groups and the consumers that can call it'],wizard:['Setup Wizard','Create a model, its route and a project — all in one guided flow'],models:['Models','Register & manage models (Service + Route, named by capability)'],routes:['Routes','Manage routes — many per service: paths, methods, hosts, strip-path'],consumers:['Consumers','Add consumers and manage ACL group membership — shows ALL consumers, incl. legacy'],acl:['Access control (ACL)','Manage which projects reach which models — groups, allow-lists, members — and audit open / unprotected services'],upstreams:['Upstreams','Load-balancing pools — create an upstream, add backend targets, watch health'],usage:['Usage','Per-consumer traffic broken down by model — requests, errors and bandwidth, by time period'],requests:['Requests','Recent requests with source IP — who called which model from where (access log)'],test:['Test','Send a real request through Kong with a project key — validate auth + routing'],audit:['Audit','Admin change log — who created / edited / deleted what, from which IP'],plugins:['Plugins','View every plugin and attach traffic / security plugins to a model'],backup:['Backup','Export the whole gateway config to JSON, or restore it from a file'],users:['Users','Portal login accounts — add / remove users, roles, passwords, MFA, and SMTP settings']};
+const PAGES={overview:['Overview','How models, routes, ACL groups and projects are linked'],topology:['Topology','The whole map — each service with its routes, plugins, ACL groups and the consumers that can call it'],wizard:['Setup Wizard','Create a model, its route and a project — all in one guided flow'],models:['Models','Register & manage models (Service + Route, named by capability)'],routes:['Routes','Manage routes — many per service: paths, methods, hosts, strip-path'],consumers:['Consumers','Add consumers and manage ACL group membership — shows ALL consumers, incl. legacy'],acl:['Access control (ACL)','Manage which projects reach which models — groups, allow-lists, members — and audit open / unprotected services'],upstreams:['Upstreams','Load-balancing pools — create an upstream, add backend targets, watch health'],usage:['Usage','Per-consumer traffic broken down by model — requests, errors and bandwidth, by time period'],requests:['Requests','Recent requests with source IP — who called which model from where (access log)'],report:['Usage Report','Cost avoided by running LLMs on-prem vs a commercial API — by project, model and source IP, any date range, CSV & PDF export'],test:['Test','Send a real request through Kong with a project key — validate auth + routing'],audit:['Audit','Admin change log — who created / edited / deleted what, from which IP'],plugins:['Plugins','View every plugin and attach traffic / security plugins to a model'],backup:['Backup','Export the whole gateway config to JSON, or restore it from a file'],users:['Users','Portal login accounts — add / remove users, roles, passwords, MFA, and SMTP settings']};
 document.querySelectorAll('.nav-item[data-tab]').forEach(t=>t.onclick=()=>{
   reqStopPoll();reqDetailClose(); // stop Requests auto-refresh + close its detail panel when leaving / re-entering any tab
   document.querySelectorAll('.nav-item').forEach(x=>x.classList.remove('active'));t.classList.add('active');
@@ -689,6 +829,7 @@ document.querySelectorAll('.nav-item[data-tab]').forEach(t=>t.onclick=()=>{
   if(tab==='upstreams') loadUpstreams();
   if(tab==='usage') loadUsage();
   if(tab==='requests'){loadRequests();reqStartPoll();}
+  if(tab==='report'){_repReportInit();loadReport();}
   if(tab==='test') loadTest();
   if(tab==='audit') loadAudit();
   if(tab==='backup') loadBackup();
@@ -1014,7 +1155,7 @@ async function loadUsage(){const body=$('#usage_body');body.innerHTML='<tr><td c
 // Time-windowed usage, aggregated from the request log (has per-request started_at + sizes).
 async function loadUsageLog(win){const body=$('#usage_body');
   if($('#us_hint'))$('#us_hint').textContent='Requests for '+win.label+', computed from the gateway request log (kept up to ~10 MB of recent traffic). Rows without a consumer are unauthenticated calls.';
-  try{const r=await fetch(REQLOG,{credentials:'same-origin'});
+  try{const r=await fetch(REQLOG,{credentials:'same-origin',headers:{'Range':'bytes=-'+REQTAILBYTES}});
     if(r.status===404){_usageRows=[];renderUsage();return;}
     if(!r.ok&&r.status!==206)throw new Error('HTTP '+r.status);
     const txt=await r.text();const agg={};let earliest=Infinity;
@@ -1071,7 +1212,7 @@ function renderUsage(){const body=$('#usage_body');const named=$('#us_named')&&$
 let _reqRows=[];
 async function loadRequests(silent){const body=$('#requests_body');
   if(!silent)body.innerHTML='<tr><td colspan="8" class="muted">Loading…</td></tr>';
-  try{const r=await fetch(REQLOG,{credentials:'same-origin'});
+  try{const r=await fetch(REQLOG,{credentials:'same-origin',headers:{'Range':'bytes=-'+REQTAILBYTES}});
     let rows=[];
     // 404 = file-log not writing yet; 416 = log just rotated/empty — treat both as "no requests"
     if(!(r.status===404||r.status===416)){
@@ -1812,6 +1953,248 @@ async function umSaveSmtp(){const body={host:$('#um_sh').value.trim(),port:parse
   try{const d=await umApi('PUT','/smtp',body);umSmtpMsg(d.message||'SMTP saved','ok');$('#um_spw').value='';umLoadSmtp();}catch(e){umSmtpMsg(e.message,'err');}}
 async function umTestSmtp(){try{const d=await umApi('POST','/smtp/test',{});umSmtpMsg(d.message||'Test sent','ok');}catch(e){umSmtpMsg(e.message,'err');}}
 function umSmtpMsg(m,t){const el=$('#um_smtpmsg');if(!el)return;el.innerHTML=`<div style="padding:8px 12px;border-radius:9px;font-size:12.5px;background:${t==='err'?'#fee2e2':'#dcfce7'};color:${t==='err'?'#991b1b':'#166534'}">${esc(m)}</div>`;setTimeout(()=>{el.innerHTML='';},4000);}
+// ===== USAGE REPORT (consumer × IP × model, custom range) =====
+const REPORT=(function(){const p=location.pathname;return (p.indexOf('/aigw/')===0||p==='/aigw')?'/aigw/report':'/report';})();
+const REP_DIMS=[['consumer','Project'],['ip','Source IP'],['model','Model']];
+const REP_DIMLABEL={consumer:'Project',ip:'Source IP',model:'Model'};
+let _rep={meta:{},rows:[]};
+let _repGroup=['consumer','ip','model'];
+let _repLast=null;
+let _repReq=0;
+// Cost basis: a list of commercial providers (name + $/1M in/out) to price the on-prem tokens against.
+// Editable live and persisted in the browser (localStorage) so it survives reloads without a code change.
+const REP_PROV_KEY='sehc_rep_providers_v2';
+// Budget tier — matches the quality class of the self-hosted open-source models (Qwen3-30B, Gemma-27B),
+// so the "cost avoided" figure compares like-for-like and holds up under scrutiny.
+const REP_PROV_DEFAULTS=[{name:'GPT-4o mini',pin:0.15,pout:0.60},{name:'Gemini 1.5 Flash',pin:0.075,pout:0.30},{name:'Claude Haiku 3.5',pin:0.80,pout:4.00}];
+let _repProviders=[];let _repActive=0;
+let _repPrice={pin:0.15,pout:0.60};
+function _repSyncActive(){const p=_repProviders[_repActive];if(p){_repPrice.pin=+p.pin||0;_repPrice.pout=+p.pout||0;}}
+function _repLoadProviders(){try{const raw=localStorage.getItem(REP_PROV_KEY);if(raw){const o=JSON.parse(raw);
+    if(o&&Array.isArray(o.providers)&&o.providers.length)_repProviders=o.providers.map(p=>({name:String(p.name||'?'),pin:_repClampP(p.pin),pout:_repClampP(p.pout)}));
+    if(o&&typeof o.active==='number')_repActive=o.active;}}catch(e){}
+  if(!_repProviders.length)_repProviders=REP_PROV_DEFAULTS.map(p=>({...p}));
+  if(!Number.isInteger(_repActive)||_repActive<0||_repActive>=_repProviders.length)_repActive=0;_repSyncActive();}
+function _repClampP(n){n=+n;return (Number.isFinite(n)&&n>=0)?n:0;}
+function _repSaveProviders(){try{localStorage.setItem(REP_PROV_KEY,JSON.stringify({providers:_repProviders,active:_repActive}));}catch(e){}}
+function _repRenderAssume(){const sel=$('#rep_prov');if(!sel)return;
+  sel.innerHTML=_repProviders.map((p,i)=>`<option value="${i}"${i===_repActive?' selected':''}>${esc(p.name)}</option>`).join('');
+  const p=_repProviders[_repActive]||{pin:0,pout:0};
+  if($('#rep_pin'))$('#rep_pin').value=_repP(p.pin);
+  if($('#rep_pout'))$('#rep_pout').value=_repP(p.pout);}
+function _repReportInit(){if(!_repProviders.length)_repLoadProviders();_repLoadLabels();_repRenderAssume();}
+// Project display names: internal consumer key → stakeholder-facing label (persisted in the browser).
+const REP_LABEL_KEY='sehc_rep_labels_v1';
+let _repLabels={};
+function _repLoadLabels(){try{const o=JSON.parse(localStorage.getItem(REP_LABEL_KEY)||'{}');if(o&&typeof o==='object'&&!Array.isArray(o))_repLabels=o;}catch(e){_repLabels={};}}
+function _repSaveLabels(){try{localStorage.setItem(REP_LABEL_KEY,JSON.stringify(_repLabels));}catch(e){}}
+function _repLabel(consumer){const raw=consumer||'';const d=_repLabels[raw];return (d&&String(d).trim())?String(d):(raw||'(unauthenticated)');}
+function repToggleLabels(){const p=$('#rep_labels');if(!p)return;if(p.hidden){repRenderLabels();p.hidden=false;}else{p.hidden=true;}}
+function repRenderLabels(){const p=$('#rep_labels');if(!p)return;
+  const cons=[...new Set((_rep.rows||[]).map(o=>o.consumer||''))].sort();
+  if(!cons.length){p.innerHTML='<div class="muted" style="font-size:12.5px">No projects in the current range — load a report first.</div>';return;}
+  const rows=cons.map(c=>`<div class="rep-lrow"><code>${esc(c||'(unauthenticated)')}</code><span class="muted">→</span><input type="text" data-raw="${esc(c)}" value="${esc(_repLabels[c]||'')}" placeholder="Display name for stakeholders"></div>`).join('');
+  p.innerHTML=`<h4>Project display names <span class="muted" style="font-weight:600;font-size:11px">· shown to stakeholders instead of the internal key</span></h4>${rows}<div style="margin-top:12px;display:flex;gap:8px"><button class="btn sm" onclick="repSaveLabels()">Save</button><button class="btn sec sm" onclick="repToggleLabels()">Close</button></div>`;}
+function repSaveLabels(){const p=$('#rep_labels');if(!p)return;
+  p.querySelectorAll('input[data-raw]').forEach(inp=>{const raw=inp.getAttribute('data-raw');const v=inp.value.trim();if(v)_repLabels[raw]=v;else delete _repLabels[raw];});
+  _repSaveLabels();p.hidden=true;toast('Project names saved','ok');renderReport();}
+function repUsd(tp,tc){return (tp/1e6)*_repPrice.pin+(tc/1e6)*_repPrice.pout;}
+function repProvSelect(){_repActive=parseInt($('#rep_prov').value,10)||0;_repSyncActive();_repSaveProviders();_repRenderAssume();renderReport();}
+function repProvEdit(){const p=_repProviders[_repActive];if(!p)return;
+  const pin=parseFloat($('#rep_pin').value),pout=parseFloat($('#rep_pout').value);
+  if(pin>=0)p.pin=pin;if(pout>=0)p.pout=pout;_repSyncActive();_repSaveProviders();renderReport();}
+function repProvAdd(){const name=(prompt('New provider name:','')||'').trim();if(!name)return;
+  _repProviders.push({name,pin:_repPrice.pin,pout:_repPrice.pout});_repActive=_repProviders.length-1;
+  _repSyncActive();_repSaveProviders();_repRenderAssume();renderReport();}
+function repProvRename(){const p=_repProviders[_repActive];if(!p)return;const name=(prompt('Rename provider:',p.name)||'').trim();if(!name)return;p.name=name;_repSaveProviders();_repRenderAssume();renderReport();}
+function repProvDelete(){if(_repProviders.length<=1){toast('Keep at least one provider','err');return;}
+  const p=_repProviders[_repActive];if(!confirm('Delete provider "'+p.name+'"?'))return;
+  _repProviders.splice(_repActive,1);if(_repActive>=_repProviders.length)_repActive=_repProviders.length-1;
+  _repSyncActive();_repSaveProviders();_repRenderAssume();renderReport();}
+function repUsd(tp,tc){return (tp/1e6)*_repPrice.pin+(tc/1e6)*_repPrice.pout;}
+function _fmtUsd(u){return '$'+(u>=1000?Math.round(u).toLocaleString('en-US'):u.toFixed(2));}
+function _repP(n){n=+n||0;return n.toFixed(3).replace(/\.?0+$/,'');}
+function _repExplainHtml(){const prov=_repProviders[_repActive]||{name:'a commercial API'};
+  return 'This figure is what the company would have paid <b>'+esc(prov.name)+'</b> for the same volume of tokens, had they not run on the on-prem <b>SEHC AI Gateway</b>. It is an estimate at the provider’s published per-token price (input + output priced separately); actual savings also exclude any commercial API rate limits or data-egress concerns.';}
+function _repFmtDate(d){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());}
+function repPreset(v){if(!v)return;const now=new Date();let from,to=new Date(now);
+  if(v==='today'){from=new Date(now);}
+  else if(v==='7d'){from=new Date(now);from.setDate(from.getDate()-6);}
+  else if(v==='30d'){from=new Date(now);from.setDate(from.getDate()-29);}
+  else if(v==='month'){from=new Date(now.getFullYear(),now.getMonth(),1);}
+  else if(v==='lastmonth'){from=new Date(now.getFullYear(),now.getMonth()-1,1);to=new Date(now.getFullYear(),now.getMonth(),0);}
+  else return;
+  $('#rep_from').value=_repFmtDate(from);$('#rep_to').value=_repFmtDate(to);loadReport();}
+async function loadReport(){
+  if(!$('#rep_from').value||!$('#rep_to').value){repPreset('30d');return;}
+  const body=$('#rep_body');body.innerHTML='<tr><td class="muted">Loading…</td></tr>';
+  const from=$('#rep_from').value,to=$('#rep_to').value;
+  const myReq=++_repReq;
+  try{
+    const r=await fetch(REPORT+'/api?from='+encodeURIComponent(from)+'&to='+encodeURIComponent(to),{credentials:'same-origin'});
+    if(r.status===503){if(myReq===_repReq)body.innerHTML='<tr><td class="muted">A report is already running — try again in a moment.</td></tr>';return;}
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const data=await r.json();
+    if(myReq!==_repReq)return; // a newer range was requested; drop this stale response
+    _rep=data;
+    _repFillFilters(_rep.rows);
+    renderReport();
+  }catch(e){if(myReq!==_repReq)return;body.innerHTML=`<tr><td style="color:var(--red)">Error: ${esc(e.message)} — is the request log present?</td></tr>`;$('#rep_stats').innerHTML='';$('#rep_chartwrap').innerHTML='';$('#rep_warn').innerHTML='';}
+}
+function repToggle(k){const i=_repGroup.indexOf(k);if(i>=0)_repGroup.splice(i,1);else _repGroup.push(k);renderReport();}
+function _repChips(){const el=$('#rep_chips');if(!el)return;
+  el.innerHTML=REP_DIMS.map(([k,lab])=>{const i=_repGroup.indexOf(k);const on=i>=0;
+    return `<span class="rep-chip ${on?'on':''}" onclick="repToggle('${k}')">${on?`<span class="ord">${i+1}</span>`:''}${esc(lab)}</span>`;}).join('');}
+function _repFillFilters(rows){
+  const fill=(sel,all,vals,anon)=>{if(!sel)return;const cur=sel.value;
+    sel.innerHTML='<option value="">'+all+'</option>'+vals.map(v=>{const val=(anon&&v==='')?'__anon__':v;const lab=anon?_repLabel(v):(v||'(unauthenticated)');return `<option value="${esc(val)}">${esc(lab)}</option>`;}).join('');
+    if([...sel.options].some(o=>o.value===cur))sel.value=cur;};
+  fill($('#rep_fcon'),'All projects',[...new Set(rows.map(o=>o.consumer))].sort(),true);
+  fill($('#rep_fip'),'All IPs',[...new Set(rows.map(o=>o.ip).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})),false);
+  fill($('#rep_fmodel'),'All models',[...new Set(rows.map(o=>o.model).filter(Boolean))].sort(),false);
+  _repChips();}
+function _repFiltered(){let rows=_rep.rows.slice();
+  const fc=$('#rep_fcon')?$('#rep_fcon').value:'',fi=$('#rep_fip')?$('#rep_fip').value:'',fm=$('#rep_fmodel')?$('#rep_fmodel').value:'';
+  if(fc)rows=rows.filter(o=>fc==='__anon__'?o.consumer==='':o.consumer===fc);
+  if(fi)rows=rows.filter(o=>o.ip===fi);
+  if(fm)rows=rows.filter(o=>o.model===fm);
+  return rows;}
+function renderReport(){
+  const rows=_repFiltered();
+  const tok=rows.reduce((a,o)=>a+o.tok_total,0),req=rows.reduce((a,o)=>a+o.req,0),err=rows.reduce((a,o)=>a+o.err,0);
+  const tp=rows.reduce((a,o)=>a+o.tok_prompt,0),tc=rows.reduce((a,o)=>a+o.tok_completion,0);
+  const proj=new Set(rows.map(o=>o.consumer).filter(Boolean)),ips=new Set(rows.map(o=>o.ip).filter(Boolean)),models=new Set(rows.map(o=>o.model).filter(Boolean));
+  $('#rep_stats').innerHTML=stat(tok.toLocaleString(),'Tokens')+stat(req.toLocaleString(),'Requests')+stat(proj.size,'Projects')+stat(ips.size,'Source IPs')+stat(models.size,'Models')+stat(err.toLocaleString(),'5xx errors');
+  const usd=repUsd(tp,tc);
+  const prov=_repProviders[_repActive]||{name:'a commercial API'};
+  const period=($('#rep_from').value||'')+' → '+($('#rep_to').value||'');
+  const basis=(tok/1e6).toFixed(2)+'M tokens served on-prem ('+(tp/1e6).toFixed(2)+'M in / '+(tc/1e6).toFixed(2)+'M out) · priced vs '+prov.name+' at $'+_repP(_repPrice.pin)+'/1M input, $'+_repP(_repPrice.pout)+'/1M output';
+  const hero=$('#rep_hero');if(hero)hero.innerHTML=`<div><div class="lab">Estimated cost avoided vs ${esc(prov.name)} · ${esc(period)}</div><div class="big">${_fmtUsd(usd)}</div></div><div class="basis">${esc(basis)}</div>`;
+  const ex=$('#rep_explain');if(ex)ex.innerHTML=_repExplainHtml();
+  repCompare(tp,tc);
+  repWarn();repChart(rows);repCumChart(rows);repDonut(rows);repBreakdown(rows);repTable(rows);
+  const pm=$('#rep_printmeta');if(pm)pm.textContent='Period '+$('#rep_from').value+' → '+$('#rep_to').value+'  ·  generated '+new Date().toLocaleString();
+}
+function repWarn(){const m=_rep.meta||{};const w=[];
+  if(m.earliest_retained&&m.from&&m.from<m.earliest_retained)w.push('Range starts before the retained request log (earliest '+new Date(m.earliest_retained).toLocaleString()+') — earlier totals are a lower bound.');
+  if(m.truncated)w.push('The scan hit its safety cap — totals may be incomplete for this range.');
+  if(m.daily_collapsed)w.push('Very high cardinality for this range — the daily trend is hidden, but the totals below are exact.');
+  const el=$('#rep_warn');if(el)el.innerHTML=w.length?('<div class="rep-warn">⚠ '+w.map(esc).join('<br>')+'</div>'):'';}
+function repChart(rows){const wrap=$('#rep_chartwrap');if(!wrap)return;
+  if(_rep.meta&&_rep.meta.daily_collapsed){wrap.innerHTML='';return;}
+  const by={};rows.forEach(o=>{if(!o.day)return;by[o.day]=(by[o.day]||0)+repUsd(o.tok_prompt,o.tok_completion);});
+  const days=Object.keys(by).sort();
+  if(days.length<4){wrap.innerHTML='';return;}
+  const vals=days.map(d=>by[d]),max=Math.max.apply(null,vals)||1;
+  const W=Math.max(640,days.length*16),H=150,pad=16,bw=W-pad*2,bh=H-pad*2;
+  const x=i=>pad+(days.length===1?bw/2:bw*i/(days.length-1));
+  const y=v=>pad+bh-(v/max)*bh;
+  const line=days.map((d,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(by[d]).toFixed(1)).join(' ');
+  const area='M'+x(0).toFixed(1)+','+(pad+bh)+' '+days.map((d,i)=>'L'+x(i).toFixed(1)+','+y(by[d]).toFixed(1)).join(' ')+' L'+x(days.length-1).toFixed(1)+','+(pad+bh)+' Z';
+  const hits=days.map((d,i)=>`<rect x="${(x(i)-bw/(days.length*2)).toFixed(1)}" y="${pad}" width="${(bw/days.length).toFixed(1)}" height="${bh}" fill="transparent"><title>${esc(d)}: ${_fmtUsd(by[d])} cost avoided</title></rect>`).join('');
+  wrap.innerHTML=`<div class="card" style="padding:14px 16px;box-shadow:none"><div class="row" style="justify-content:space-between"><div class="muted" style="font-weight:700">Cost avoided per day</div><div class="muted">${esc(days[0])} → ${esc(days[days.length-1])}</div></div><svg class="rep-chart" style="margin-top:6px" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Cost avoided per day from ${esc(days[0])} to ${esc(days[days.length-1])}"><line class="axis" x1="${pad}" y1="${pad+bh}" x2="${W-pad}" y2="${pad+bh}"/><path class="area" d="${area}"/><path class="line" vector-effect="non-scaling-stroke" d="${line}"/>${hits}</svg></div>`;}
+function repCumChart(rows){const wrap=$('#rep_cumwrap');if(!wrap)return;
+  if(_rep.meta&&_rep.meta.daily_collapsed){wrap.innerHTML='';return;}
+  const by={};rows.forEach(o=>{if(!o.day)return;by[o.day]=(by[o.day]||0)+repUsd(o.tok_prompt,o.tok_completion);});
+  const days=Object.keys(by).sort();
+  if(days.length<4){wrap.innerHTML='';return;}
+  let run=0;const cum=days.map(d=>{run+=by[d];return run;});
+  const max=Math.max.apply(null,cum)||1;
+  const W=Math.max(640,days.length*16),H=150,pad=16,bw=W-pad*2,bh=H-pad*2;
+  const x=i=>pad+(days.length===1?bw/2:bw*i/(days.length-1));
+  const y=v=>pad+bh-(v/max)*bh;
+  const line=days.map((d,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(cum[i]).toFixed(1)).join(' ');
+  const area='M'+x(0).toFixed(1)+','+(pad+bh)+' '+days.map((d,i)=>'L'+x(i).toFixed(1)+','+y(cum[i]).toFixed(1)).join(' ')+' L'+x(days.length-1).toFixed(1)+','+(pad+bh)+' Z';
+  const hits=days.map((d,i)=>`<rect x="${(x(i)-bw/(days.length*2)).toFixed(1)}" y="${pad}" width="${(bw/days.length).toFixed(1)}" height="${bh}" fill="transparent"><title>${esc(d)}: ${_fmtUsd(cum[i])} cumulative</title></rect>`).join('');
+  wrap.innerHTML=`<div class="card" style="padding:14px 16px;box-shadow:none"><div class="row" style="justify-content:space-between"><div class="muted" style="font-weight:700">Cumulative cost avoided</div><div class="muted">running total</div></div><svg class="rep-chart" style="margin-top:6px" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Cumulative cost avoided from ${esc(days[0])} to ${esc(days[days.length-1])}"><line class="axis" x1="${pad}" y1="${pad+bh}" x2="${W-pad}" y2="${pad+bh}"/><path class="area" d="${area}"/><path class="line" vector-effect="non-scaling-stroke" d="${line}"/>${hits}</svg></div>`;}
+const REP_DONUT_COLORS=['#3b82f6','#f59e0b','#10b981','#ef4444','#8b5cf6','#14b8a6','#94a3b8'];
+function repDonut(rows){const wrap=$('#rep_donutwrap');if(!wrap)return;
+  const m=Object.create(null);
+  rows.forEach(o=>{const k=o.consumer||'';m[k]=(m[k]||0)+repUsd(o.tok_prompt,o.tok_completion);});
+  let data=Object.entries(m).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
+  const total=data.reduce((a,e)=>a+e[1],0);
+  if(data.length<2||total<=0){wrap.innerHTML='';return;}
+  if(data.length>6){const other=data.slice(6).reduce((a,e)=>a+e[1],0);data=data.slice(0,6);data.push(['Other',other]);}
+  let off=25;const segs=data.map((e,i)=>{const pct=e[1]/total*100,c=REP_DONUT_COLORS[i%REP_DONUT_COLORS.length];
+    const s=`<circle cx="21" cy="21" r="15.915" fill="none" stroke="${c}" stroke-width="5" stroke-dasharray="${pct.toFixed(2)} ${(100-pct).toFixed(2)}" stroke-dashoffset="${off.toFixed(2)}"></circle>`;off-=pct;return s;}).join('');
+  const legend=data.map((e,i)=>{const c=REP_DONUT_COLORS[i%REP_DONUT_COLORS.length],pct=e[1]/total*100,nm=(e[0]==='Other')?'Other':_repLabel(e[0]);
+    return `<div class="rep-dleg-row"><span class="rep-dleg-sw" style="background:${c}"></span><span class="rep-bar-lab">${esc(nm)}</span><span class="rep-dleg-val">${_fmtUsd(e[1])} · ${pct.toFixed(0)}%</span></div>`;}).join('');
+  wrap.innerHTML=`<div class="card rep-bcard"><div class="rep-btitle">Cost avoided by project<span class="muted" style="font-weight:600;font-size:11px">· share of ${_fmtUsd(total)}</span></div>`+
+    `<div class="rep-donut"><svg viewBox="0 0 42 42" role="img" aria-label="Cost avoided share by project"><circle cx="21" cy="21" r="15.915" fill="none" stroke="var(--hover)" stroke-width="5"></circle>${segs}</svg><div class="rep-dleg">${legend}</div></div></div>`;}
+function repCompare(tp,tc){const wrap=$('#rep_compare');if(!wrap)return;
+  if(!(tp+tc>0)||!_repProviders.length){wrap.innerHTML='';return;}
+  const totM=((tp+tc)/1e6).toFixed(2);
+  const body=_repProviders.map((p,i)=>{const u=(tp/1e6)*(+p.pin||0)+(tc/1e6)*(+p.pout||0),on=i===_repActive;
+    return `<tr${on?' class="rep-cmp-on"':''}><td><b>${esc(p.name)}</b>${on?' <span class="rep-cmp-tag">shown above</span>':''}</td><td class="muted" style="text-align:right">$${_repP(p.pin)} / $${_repP(p.pout)}</td><td style="text-align:right"><b>${_fmtUsd(u)}</b></td></tr>`;}).join('');
+  wrap.innerHTML=`<div class="card rep-bcard"><div class="rep-btitle">If these tokens ran on a commercial API<span class="muted" style="font-weight:600;font-size:11px">· same ${totM}M tokens</span></div>`+
+    `<table class="rep-cmp"><thead><tr><th>Provider</th><th style="text-align:right">$/1M&nbsp;in·out</th><th style="text-align:right">Would&nbsp;cost&nbsp;(USD)</th></tr></thead>`+
+    `<tbody>${body}</tbody>`+
+    `<tfoot><tr><td><b>On-prem (SEHC AI Gateway)</b></td><td style="text-align:right" class="muted">—</td><td style="text-align:right"><b style="color:var(--primary-t)">$0 API fees</b></td></tr></tfoot></table></div>`;}
+function repBreakdown(rows){const wrap=$('#rep_breakdown');if(!wrap)return;
+  const agg=(key,metric)=>{const m=Object.create(null);
+    rows.forEach(o=>{const raw=o[key];const k=(key==='consumer')?(raw||'(unauthenticated)'):(raw||'—');
+      m[k]=(m[k]||0)+(metric==='req'?o.req:(metric==='usd'?repUsd(o.tok_prompt,o.tok_completion):o.tok_total));});
+    return Object.entries(m).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,8);};
+  const num=n=>Math.round(n).toLocaleString();
+  const card=(title,metricLab,data,fmt)=>{
+    if(!data.length)return `<div class="card rep-bcard"><div class="rep-btitle">${esc(title)}</div><div class="muted" style="font-size:12px;padding:6px 2px">No data in this range.</div></div>`;
+    const max=data[0][1]||1;
+    const bars=data.map(e=>{const pct=Math.max(3,Math.round(e[1]/max*100));
+      return `<div class="rep-bar-row" title="${esc(e[0])}: ${fmt(e[1])} ${esc(metricLab)}"><div class="rep-bar-lab">${esc(e[0])}</div><div class="rep-bar-track"><div class="rep-bar-fill" style="width:${pct}%"></div></div><div class="rep-bar-val">${fmt(e[1])}</div></div>`;}).join('');
+    return `<div class="card rep-bcard"><div class="rep-btitle">${esc(title)}<span class="muted" style="font-weight:600;font-size:11px">· by ${esc(metricLab)}</span></div><div class="rep-bars">${bars}</div></div>`;};
+  if(_rep.meta&&_rep.meta.daily_collapsed&&!rows.length){wrap.innerHTML='';return;}
+  wrap.innerHTML=
+    card('Top Projects','cost avoided',agg('consumer','usd').map(e=>[_repLabel(e[0]==='(unauthenticated)'?'':e[0]),e[1]]),_fmtUsd)+
+    card('Top Models','cost avoided',agg('model','usd'),_fmtUsd)+
+    card('Top Source IPs','requests',agg('ip','req'),num);}
+function repTable(rows){const head=$('#rep_head'),body=$('#rep_body');if(!head||!body)return;
+  const dims=_repGroup.slice();
+  const metricCols='<th style="text-align:right">Requests</th><th style="text-align:right">5xx</th><th style="text-align:right">Tokens</th><th style="text-align:right">Prompt</th><th style="text-align:right">Completion</th><th style="text-align:right">In</th><th style="text-align:right">Out</th><th style="text-align:right">Saved&nbsp;($)</th>';
+  head.innerHTML='<tr>'+(dims.length?dims.map(d=>`<th>${REP_DIMLABEL[d]}</th>`).join(''):'<th>Scope</th>')+metricCols+'</tr>';
+  const groups=Object.create(null);
+  rows.forEach(o=>{const key=dims.length?dims.map(d=>o[d]||'').join('\u0001'):'__all__';
+    const g=groups[key]||(groups[key]={vals:dims.map(d=>o[d]),req:0,err:0,tt:0,tp:0,tc:0,ing:0,eg:0});
+    g.req+=o.req;g.err+=o.err;g.tt+=o.tok_total;g.tp+=o.tok_prompt;g.tc+=o.tok_completion;g.ing+=o.ingress;g.eg+=o.egress;});
+  const list=Object.values(groups).sort((a,b)=>b.tt-a.tt||b.req-a.req);
+  const num=n=>Math.round(n).toLocaleString();
+  const dimCell=(d,v)=>d==='consumer'?`<b>${esc(_repLabel(v))}</b>`:(d==='model'?`<span class="pill model">${esc(v||'—')}</span>`:`<code>${esc(v||'—')}</code>`);
+  const span=dims.length||1;
+  let html=list.length?list.map(g=>{
+    const cells=dims.length?dims.map((d,i)=>`<td>${dimCell(d,g.vals[i])}</td>`).join(''):'<td><b>All traffic</b></td>';
+    return `<tr class="rep-grp">${cells}<td style="text-align:right">${num(g.req)}</td><td style="text-align:right">${g.err?'<span style="color:var(--red)">'+num(g.err)+'</span>':'0'}</td><td style="text-align:right"><b>${num(g.tt)}</b></td><td style="text-align:right" class="muted">${num(g.tp)}</td><td style="text-align:right" class="muted">${num(g.tc)}</td><td style="text-align:right">${fmtBytes(g.ing)}</td><td style="text-align:right">${fmtBytes(g.eg)}</td><td style="text-align:right"><b>${_fmtUsd(repUsd(g.tp,g.tc))}</b></td></tr>`;}).join('')
+    :`<tr><td colspan="${span+8}" class="muted">No traffic in this range.</td></tr>`;
+  if(list.length){const T=list.reduce((a,g)=>{a.req+=g.req;a.err+=g.err;a.tt+=g.tt;a.tp+=g.tp;a.tc+=g.tc;a.ing+=g.ing;a.eg+=g.eg;return a;},{req:0,err:0,tt:0,tp:0,tc:0,ing:0,eg:0});
+    html+=`<tr style="border-top:2px solid var(--line);font-weight:800"><td colspan="${span}">Total</td><td style="text-align:right">${num(T.req)}</td><td style="text-align:right">${num(T.err)}</td><td style="text-align:right">${num(T.tt)}</td><td style="text-align:right">${num(T.tp)}</td><td style="text-align:right">${num(T.tc)}</td><td style="text-align:right">${fmtBytes(T.ing)}</td><td style="text-align:right">${fmtBytes(T.eg)}</td><td style="text-align:right"><b>${_fmtUsd(repUsd(T.tp,T.tc))}</b></td></tr>`;}
+  body.innerHTML=html;_repLast={dims,list};}
+function repExportHtml(){if(!_repLast){toast('Nothing to export yet','err');return;}
+  const from=$('#rep_from').value,to=$('#rep_to').value,gen=new Date().toLocaleString();
+  const css=Array.from(document.querySelectorAll('style')).map(s=>s.textContent).join('\n');
+  const grab=sel=>{const el=document.querySelector(sel);return el?el.outerHTML:'';};
+  const tbl=(function(){const t=document.querySelector('#tab-report table');return t?'<div style="overflow:auto;margin-top:16px">'+t.outerHTML+'</div>':'';})();
+  const exportCss=css+'\nbody.rep-export{display:block;background:#fff;color:var(--text);padding:28px;max-width:960px;margin:0 auto}'+
+    '.rep-export .rep-exhead{margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:12px}'+
+    '.rep-export .rep-exhead h1{font-size:19px;margin:0 0 3px}'+
+    '.rep-export #rep_explain{margin-top:12px}';
+  const doc='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
+    '<title>SEHC AI Gateway — Usage Report '+esc(from)+' to '+esc(to)+'</title><style>'+exportCss+'</style></head>'+
+    '<body class="rep-export"><div class="rep-exhead"><h1>SEHC AI Gateway — AI Usage &amp; Cost-Avoidance Report</h1>'+
+    '<div class="muted">Period '+esc(from)+' → '+esc(to)+' · generated '+esc(gen)+'</div></div>'+
+    grab('#rep_hero')+grab('#rep_explain')+grab('#rep_compare')+grab('#rep_stats')+grab('#rep_trendrow')+grab('#rep_donutwrap')+grab('#rep_breakdown')+tbl+
+    '</body></html>';
+  const blob=new Blob([doc],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='sehc-ai-usage-report_'+from+'_'+to+'.html';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+  toast('HTML report exported','ok');}
+function repCSV(){if(!_repLast){toast('Nothing to export yet','err');return;}
+  const dims=_repLast.dims,list=_repLast.list;
+  const header=(dims.length?dims.map(d=>REP_DIMLABEL[d]):['Scope']).concat(['Requests','Errors_5xx','Tokens','Prompt_tokens','Completion_tokens','In_bytes','Out_bytes','Cost_avoided_USD']);
+  const q=v=>{v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
+  const lines=[header.map(q).join(',')];
+  list.forEach(g=>{const dimv=dims.length?dims.map((d,i)=>d==='consumer'?_repLabel(g.vals[i]):(g.vals[i]||'')):['All traffic'];
+    lines.push(dimv.concat([g.req,g.err,g.tt,g.tp,g.tc,g.ing,g.eg,repUsd(g.tp,g.tc).toFixed(2)]).map(q).join(','));});
+  const blob=new Blob([lines.join('\n')],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='usage-report_'+$('#rep_from').value+'_'+$('#rep_to').value+'.csv';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+  toast('CSV exported','ok');}
+function repPrint(){window.print();}
 ping();loadOverview();
 </script>
 </body>

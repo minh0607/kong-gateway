@@ -19,6 +19,7 @@ class Config:
     mfa_state_file: str
     lockouts_file: str
     audit_dir: str
+    reqlog_dir: str
     session_secret: str
     session_max_age: int
     smtp_host: str
@@ -55,6 +56,7 @@ class Config:
             mfa_state_file=os.environ.get("MFA_STATE_FILE", "/data/mfa_state.json"),
             lockouts_file=os.environ.get("LOCKOUTS_FILE", "/data/lockouts.json"),
             audit_dir=os.environ.get("AUDIT_DIR", "/data/audit"),
+            reqlog_dir=os.environ.get("REQLOG_DIR", "/data/reqlog"),
             session_secret=secret,
             session_max_age=int(os.environ.get("SESSION_MAX_AGE", "1800")),
             smtp_host=smtp_host,

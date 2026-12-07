@@ -3,9 +3,16 @@
 # replaced with the absolute path, e.g. /opt/kong/data/reqlog/requests.log).
 # The Kong file-log plugin runs with reopen=true, so it reopens the file on the
 # next write after rotation — no Kong restart or signal needed.
+#
+# Daily dated retention (requests.log-YYYYMMDD[.gz]) so the portal Usage Report
+# can aggregate any custom date range back ~90 days. dateext names each file by
+# its rotation day; the report filters precisely on each line's started_at, so
+# the filename is only a coarse prefilter. delaycompress keeps yesterday's file
+# uncompressed; older ones are gzipped and read back transparently.
 __REQLOG__ {
-    size 10M
-    rotate 3
+    daily
+    rotate 90
+    dateext
     missingok
     notifempty
     compress
